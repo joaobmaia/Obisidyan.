@@ -11,7 +11,7 @@
   ==Pessoas Famosas==
 Haydn, Mozart e Beethoven. 
 Contexto Histórico: Iluminismo
-Distinção entre movimento [[Barroco]]
+Distinção entre movimento [[Barroco]] 1750
 - Medolias se tornam mais fáceis e lineares e com isso granja uma comunicaçnao mais ampla com o público. 
 - Estilo mais amável e ganha uma textura de preferência ==Homfônica==
 - Organização clara: é possível notar o início, meio e fim. 
@@ -38,7 +38,7 @@ Temos a parte Moderata que é desenvolvida pela forma sonata.
 
 Tonalidade: Dó maior ou Lá menor. 
 
-Fração de Compasso: C significa 4 por 4 
+Fração de Compasso: C significa 4 por 4  no entanto tem compasso de base binaria. 
 
 > [!attention] 
 > Temos Coda -> FIM

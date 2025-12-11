@@ -59,6 +59,7 @@ Para compreender essa dinâmica, os pensamentos do líder indígena e ambientali
 
 omo resultado, o **direito à vida e a um meio ambiente equilibrado**, garantidos pela Constituição de 1988, tornam-se **teóricos** para uma grande parcela da população. Na prática, o acesso a um ambiente saudável é determinado por **fatores censitários e raciais**: a infraestrutura e a tecnologia que suprem necessidades básicas, como saneamento e ar puro, concentram-se em áreas elitizadas, **majoritariamente habitadas por brancos**, enquanto as zonas de risco e alta poluição são ocupadas pelas populações historicamente marginalizadas.
 
+Por síntese, processo industrial está cada vez se adaptando e se modernizando; no entanto, a realidade socioambiental está cada vez em situação de perigo. Dessa forma, como orgão do Estado - MInistério do Meio Ambiente -, confio e espero que tome medidas para progresso social. 
 
 **Novas Palavras:**
 - **Premente:** Urgente, que pressiona

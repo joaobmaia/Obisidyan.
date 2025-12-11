@@ -1,0 +1,2 @@
+Teatro 
+Exploração do povo, do proletariado - Fazer o público refletir sobre isso - Povo estava ficando doente, água contaminada, o medico vai tentar conversar com o prefeito para acabar com a circularem da água, mas o medido é tratado como inimigo devido 

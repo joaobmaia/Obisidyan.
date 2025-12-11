@@ -15,7 +15,10 @@
 ## 📖 CONCEITOS FUNDAMENTAIS
 **Definição principal:**
 [Definição clara e concisa do assunto]
-Ópera: Tem uma parte Senica, mas o objetivo é a musica, não é falado mas sim cantado  seguindo a linha de estrutura erudita. 
+Ópera: Tem uma parte cenica, mas o objetivo é a musica, não é falado mas sim cantado - surgiu junto com o barroco > MUSICA ERUDITA
+
+Concerto: Tem uma forma de estrutura mais específica, não tem um enrredo cênico 
+Músical: Aspecto cênico e enrredo bosta 
 
 Caracterisca: Textura Vocal 
 [Reflete a maneira de como ela é]
@@ -26,8 +29,9 @@ Concerto: Apenas uma contrução Musical.  -> Tem formas músicas Swit
 
 Área dentro de uma opera Carmem
 	> Área é uma peça vocal dentro de uma ópera -> Especie de apresentação de personagem 
+	
 
-Textura vocal Normal: COntralto - Na interpretação é uma contralto(não vai ser tão grave)
+Textura vocal Normal: COntralto - Na interpretação é uma soprano-mesoprano(não vai ser tão grave)
 
 **Palavras-chave:**
 - #termo1: []
@@ -35,7 +39,9 @@ Textura vocal Normal: COntralto - Na interpretação é uma contralto(não vai s
 - #termo3: [definição breve]
 
 
-
+CARACTERISTICAS DA MUSICA CLASSICA: 
+- Ter uma ideia de musica harmonica, calma - de boa pra estudar. 
+- Simetria até na musica, nao impactar de maneira estranha. 
 ## 🔍 CARACTERÍSTICAS DO ROMANTISMO
 - [ ] Dramatismo / Sentimentalismo
 Clássico tava faltando as emoções -> Perde a simetria para abordar o sentimentos
@@ -43,22 +49,22 @@ Clássico tava faltando as emoções -> Perde a simetria para abordar o sentimen
 Richard Vagner e o Nosso mano Geoge 
 - [ ] Reflete o Nacionalismo apenas na língua cantada 
 
-## Obra: Predominante HOMFONICA 
+## Obra: Predominante HOMOFONICA 
 
-Fração de compasso: binario 
+**Fração de compasso: binario** 
 
 Praça - Quartel - Fabrica de Tabaco 
 		Cabo dom Jose - Carmem 
-		Micaela gosta do DOm José -> pede pra mão mandar um pedido para o caba tomar cafe com a sua filha (Micaela). Após isso, temos a representação da Carmem cantando no período de intervalo da fabrica, a sua apresentação de um amor forte. Depois ela entra em conflito com um mulher na fabrica(machuca com a faca) - Ele é presa pelo caba, ela seduz ele, caba cai na labia dela - Ela sai, daí o caba é preso devido liberar a Carmem. Carmem acaba indo fazer um trampo em uma taverna, ela fica esperando o DOM JOSE, tem um momento que um toleiro dá em cima, mas ela nega. Carmem é persuadida pela galera do contrabando - chama o DOM JOSE  - Dai aparece  o tenente de DOM JOSE... Acabam com o tenente e fogem junto com a galera do contrabando. 3- Ela consulta um [CARTOMANTE] e fala que vai dar alguma coisa ruim. CABA DOM JOSE recebe carta da Micaela, - fala: Putz, não vou ver a mãe dela não, veia morimbuda - Acorco de aparece o TOREIRO, DOM JOSE E TOREIRO brigam. Depois  CABA DOM JOSE vai ver a veia morimbuda, nessa viagem Carmem troca DOM JOSE. Após isso, DOM José fica puto, vai ir procurar a Carmem e mata ela e se 
+		Micaela gosta do DOm José -> pede pra mão mandar um pedido para o caba tomar cafe com a sua filha (Micaela). Após isso, temos a representação da Carmem cantando no período de intervalo da fabrica, a sua apresentação de um amor forte. Depois ela entra em conflito com um mulher na fabrica(machuca com a faca) - Ele é presa pelo caba, ela seduz ele, caba cai na labia dela - Ela sai, daí o caba é preso devido liberar a Carmem. Carmem acaba indo fazer um trampo em uma taverna, ela fica esperando o DOM JOSE, tem um momento que um toleiro dá em cima, mas ela nega. Carmem é persuadida pela galera do contrabando - chama o DOM JOSE  - Dai aparece  o tenente de DOM JOSE... Acabam com o tenente e fogem junto com a galera do contrabando. 3- Ela consulta um [CARTOMANTE] e fala que vai dar alguma coisa ruim. CABA DOM JOSE recebe carta da Micaela, - fala: Putz, não vou ver a mãe dela não, veia morimbuda - Acorco de aparece o TOREIRO, DOM JOSE E TOREIRO brigam. Depois  CABA DOM JOSE vai ver a veia morimbuda, nessa viagem Carmem troca DOM JOSE. Após isso, DOM José fica puto, vai ir procurar a Carmem e mata ela e se mata
 	**Compoisção**
 	- 1 tema: Fala sobre paixão forte (nosso, e fica em contraste com o 2)
 >**Técnicas**
-Baixo Ostinato - Para fazer ligação entre temas
-> Estrume tos de Cordas Frixonadas: BIZICAR (bislicar)
-> Cromatismo: Ultilizar uma melodia com as notas naturais com as alteradas. 
+Baixo Ostinato ou Baixo Costino - Para fazer ligação entre temas - Início ate o final - guia a musica
+> Estrume tos de Cordas Frixonadas: BIZICATO (bislicar) - 
+> Cromatismo: Ultilizar uma melodia com as notas naturais com as alteradas - tipogradiente.
 
 Podemos Perceber a interação entre 
-	- 2 Tema: Coro De opera / Orquestra. 
+	- 2 Tema: Coro De opera / Orquestra. - Andamentos diferentes 
 
 ## 📊 CLASSIFICAÇÕES/DIVISÕES
 (Quando aplicável)
