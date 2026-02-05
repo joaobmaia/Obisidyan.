@@ -1,8 +1,11 @@
 [
-<<<<<<< HEAD
-  "obsidian-excalidraw-plugin"
-=======
   "obsidian-admonition",
-  "highlightr-plugin"
->>>>>>> 20cc69968cfc96a8643590c8b176d55e6224b24c
+  "calendar",
+  "emoji-magic",
+  "obsidian-excalidraw-plugin",
+  "highlightr-plugin",
+  "templater-obsidian",
+  "periodic-notes",
+  "obsidian-kindle-plugin",
+  "obsidian-book-search-plugin"
 ]

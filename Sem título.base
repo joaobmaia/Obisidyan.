@@ -1,3 +1,11 @@
+properties:
+  note.tags:
+    displayName: Livros
 views:
   - type: table
     name: Tabela
+    order:
+      - tags
+    sort:
+      - property: tags
+        direction: ASC

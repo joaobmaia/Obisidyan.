@@ -1,6 +1,6 @@
 Propriedades do Som: 
  - Altura: Grave(-F) ou Agudo(+F)
-	 > Soprano - Meso SOprano - Contralto (Textura vocal do Agudo)
+	 > Soprano - MesoSOprano - Contralto (Textura vocal do Agudo)
 	 > Tenor Baritono Baixo (Textura vocal do grave)
  - Duração: Tempo que o som durau
  - Timbre: Qualidade única do som 
